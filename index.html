@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo-List</title>
+    <link rel="icon" type="img" href="app icon.png">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="app">
+        <header>
+            <div>
+                <h1>Todo List</h1>
+                <div class="subtitle">Lightweight, localStorage-backed, keyboard-friendly</div>
+            </div>
+        </header>
+
+        <section class="card" aria-label="Todo app">
+            <div class="input-row">
+                <input id="todo-input" class="input" placeholder="What needs to be done? (press Enter to add)"
+                    aria-label="Add todo" />
+                <button id="add-btn" class="add-btn" aria-label="Add todo">Add</button>
+            </div>
+
+            <div class="controls">
+                <div class="filters" role="tablist" aria-label="Filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="active">Active</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+                <div>
+                    <button id="clear-completed" class="filter-btn" title="Clear completed">Clear completed</button>
+                </div>
+            </div>
+
+            <div id="list" class="list" aria-live="polite"></div>
+
+            <div id="empty" class="empty" hidden>You have no todos — add one above.</div>
+
+            <footer class="small">Tip: Double-click a todo to edit. Use Enter to save edits and Esc to cancel.</footer>
+        </section>
+    </div>
+
+
+
+</body>
+<script src="script.js"></script>
+
+</html>
